@@ -1,0 +1,23 @@
+edge_id,from,to,route,miles,capacity,keywords
+E01,POLA,LADT,I-110,22,4000,Harbor Freeway|I-110
+E02,POLB,LADT,I-710,20,5000,Long Beach Freeway|I-710
+E03,POLA,POLB,SR-47,5,3000,Gerald Desmond Bridge|Vincent Thomas Bridge|Terminal Island|SR-47
+E04,LADT,ONT,I-10,45,5000,San Bernardino Freeway|I-10
+E05,POLB,ONT,SR-91,55,3500,Riverside Freeway|SR-91|SR-60
+E06,ONT,BAR,I-15,75,3500,Cajon Pass|I-15 Victorville
+E07,BAR,VEG,I-15,155,3000,I-15 Baker|Mojave National Preserve|Primm
+E08,LADT,BAK,I-5,110,4500,Grapevine|Tejon Pass|Gorman|Lebec|Castaic
+E09,LADT,MOJ,SR-14,95,2000,Antelope Valley Freeway|SR-14|Palmdale|Lancaster
+E10,MOJ,BAK,SR-58,65,1800,Tehachapi Pass|Tehachapi|SR-58 Keene
+E11,BAR,MOJ,SR-58,70,1800,SR-58 Boron|Kramer Junction|Hinkley
+E12,BAK,FRE,SR-99,110,4000,SR-99 Delano|SR-99 Tulare|Kings River Bridge|Selma
+E13,BAK,STK,I-5,230,3500,I-5 Kettleman City|I-5 Westside|Los Banos|Coalinga
+E14,FRE,STK,SR-99,125,3500,SR-99 Merced|SR-99 Modesto|Madera|Chowchilla
+E15,STK,SAC,SR-99,50,4000,SR-99 Lodi|Elk Grove|I-5 Lodi
+E16,STK,OAK,I-580,70,4000,Altamont Pass|I-580|I-205|Tracy
+E17,SAC,OAK,I-80,80,4000,Carquinez Bridge|I-80 Vallejo|I-80 Fairfield
+E18,LADT,SLO,US-101,190,2500,US-101 Ventura|US-101 Santa Barbara|Gaviota|Conejo Grade
+E19,SLO,SJ,US-101,155,2500,US-101 Salinas|US-101 Paso Robles|King City|Cuesta Grade
+E20,SJ,OAK,I-880,40,3500,Nimitz Freeway|I-880
+E21,LADT,SDG,I-5,120,4000,I-5 San Clemente|I-5 Oceanside|Camp Pendleton
+E22,ONT,SDG,I-15,100,3000,I-15 Temecula|I-15 Escondido

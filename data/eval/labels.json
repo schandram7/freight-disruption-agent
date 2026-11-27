@@ -1,0 +1,24 @@
+{
+  "_note": "Gold labels for the extractor evaluation. Factors within +/-0.1 count as correct.",
+  "01_grapevine_snow.txt": {
+    "E08": 0.0
+  },
+  "02_grapevine_and_tehachapi.txt": {
+    "E08": 0.0,
+    "E10": 0.0
+  },
+  "03_port_bridge.txt": {
+    "E03": 0.0,
+    "E02": 0.5
+  },
+  "04_sr99_bridge.txt": {
+    "E12": 0.4
+  },
+  "05_reopened.txt": {
+    "E08": 1.0
+  },
+  "06_hard_paraphrase.txt": {
+    "E08": 0.0,
+    "E17": 0.0
+  }
+}

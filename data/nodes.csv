@@ -1,0 +1,16 @@
+node_id,name,type,lat,lon
+POLA,Port of Los Angeles,port,33.736,-118.262
+POLB,Port of Long Beach,port,33.754,-118.216
+LADT,LA Basin rail/DC hub (Commerce),hub,34.000,-118.159
+ONT,Inland Empire warehouses (Ontario),hub,34.063,-117.651
+BAR,Barstow,junction,34.898,-117.022
+VEG,Las Vegas,city,36.170,-115.140
+MOJ,Mojave,junction,35.053,-118.174
+BAK,Bakersfield,city,35.373,-119.019
+FRE,Fresno,city,36.738,-119.787
+STK,Stockton,city,37.958,-121.291
+SAC,Sacramento,city,38.582,-121.494
+OAK,Port of Oakland,port,37.796,-122.279
+SJ,San Jose,city,37.338,-121.886
+SLO,San Luis Obispo,junction,35.283,-120.660
+SDG,San Diego,city,32.716,-117.161

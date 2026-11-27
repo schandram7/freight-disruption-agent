@@ -1,0 +1,13 @@
+shipment_id,origin,destination,truckloads_per_day,commodity
+S01,POLA,ONT,1800,import containers to IE warehouses
+S02,POLB,ONT,2200,import containers to IE warehouses
+S03,POLA,FRE,600,import consumer goods
+S04,POLB,SAC,500,import consumer goods
+S05,POLB,STK,700,import consumer goods
+S06,POLA,VEG,800,import consumer goods
+S07,LADT,BAK,900,domestic distribution
+S08,LADT,SJ,500,domestic distribution
+S09,POLA,SDG,600,import consumer goods
+S10,OAK,BAK,400,domestic distribution
+S11,FRE,POLA,500,agricultural exports (nuts/produce)
+S12,STK,POLB,600,agricultural exports (hay/grain)

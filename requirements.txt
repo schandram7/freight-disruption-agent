@@ -1,0 +1,4 @@
+ortools>=9.10
+anthropic>=0.40
+matplotlib>=3.8
+pytest>=8.0
