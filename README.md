@@ -113,6 +113,3 @@ tests/       optimizer invariants, extractor, agent loop with a scripted fake cl
 - Live feeds: Caltrans QuickMap / CHP incident APIs in place of text files.
 - Bridge vulnerability scores, so the agent can flag at-risk segments before they fail.
 
-## License
-
-MIT
